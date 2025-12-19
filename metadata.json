@@ -1,0 +1,7 @@
+{
+  "name": "MediPulse Health Dashboard",
+  "description": "A consumer-focused healthcare data application for monitoring vitals, tracking medical history, and interacting with an AI health assistant for personalized insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
